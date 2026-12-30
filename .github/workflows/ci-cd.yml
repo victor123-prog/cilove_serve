@@ -31,7 +31,7 @@ jobs:
           host: ${{ secrets.VPS_IP }}
           username: ${{ secrets.VPS_USER }}
           key: ${{ secrets.SSH_PRIVATE_KEY }}
-          source: "target/*.jar,docker-compose.yml,Dockerfile,mcp_sever"
+          source: "target/*.jar,docker-compose.yml,Dockerfile,mcp_server"
           target: /opt/victor
 
       - name: Deploy to VPS
